@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<div class="registration-card">
+    <h2 class="text-center text-white mb-4">Register</h2>
+    <form id="regForm" novalidate>
+        <div class="mb-3">
+            <label for="name" class="form-label text-white">Name</label>
+            <input type="text" class="form-control" id="name" name="name" required>
+            <div class="invalid-feedback">Name is required.</div>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label text-white">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+            <div class="invalid-feedback">Valid email required.</div>
+        </div>
+        <div class="mb-4">
+            <label for="password" class="form-label text-white">Password</label>
+            <input type="password" class="form-control" id="password" name="password" required>
+            <div class="invalid-feedback">Password must be 8+ chars with number & special char.</div>
+        </div>
+        <button type="submit" class="btn btn-register w-100">Register</button>
+    </form>
+</div>
+{% endblock %}

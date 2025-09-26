@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+
+# Instance folder (contains database and secrets)
+instance/
+
+# Environment variables file (if you use one)
+.env
